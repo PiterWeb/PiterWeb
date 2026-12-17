@@ -1,9 +1,8 @@
 ## About me 📘
 
-- 🎊 Enthusiasmed about Web development 
-- ⌨️ Interested on WebRTC, Rust, Typescript, Kotlin and Go
-- 🌱 Always learning a cool techonology or programming language
-- 👷‍♂️ Working everyday on my projects
+- 🎊 Enthusiasmed about Free/Libre Software
+- ⌨️ Interested on decentralisation, LISP and niche software
+- 🌱 Always learning a cool technology or programming language
 - 👬 Looking to collaborate on open source projects
 - 📫 How to reach me: piterzdev@gmail.com
 - 🎶 I really enjoy music, I listen to songs of all genres and from all over the world: Russia, Albania, Germany, Korea, Italy ...
